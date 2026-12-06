@@ -1,7 +1,7 @@
 # Prompt image Three.js miner
 
-Drafts come from the newest supported model through the competition witness; later rounds rewrite them while the renders
-are compared with the image, and a final step turns the module to the angle the photo shows.
+Drafts come from the newest supported model through the competition witness; full rewrites come first, then patch rounds
+that keep a change only when the renders get closer, and a final step turns the module to the angle the photo shows.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
